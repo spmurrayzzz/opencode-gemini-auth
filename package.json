@@ -1,7 +1,7 @@
 {
   "name": "@spmurrayzzz/opencode-gemini-auth",
   "module": "index.ts",
-  "version": "1.1.4",
+  "version": "2.0.0",
   "author": "jenslys",
   "repository": "https://github.com/spmurrayzzz/opencode-gemini-auth",
   "files": [
